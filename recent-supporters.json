@@ -1,7 +1,17 @@
 {
   "_comment": "Made by scripts/recent-supporters.py - don't edit. Recent supporters on the sponsors page.",
-  "checked": "2026-11-29T13:45:50Z",
+  "checked": "2026-11-30T16:10:32Z",
   "activity": [
+    {
+      "name": "Patrick",
+      "url": "https://github.com/ZuneTracks",
+      "source": "GitHub Sponsors",
+      "time": 1796049626,
+      "tier": "Supporter",
+      "emoji": "💙",
+      "amount": null,
+      "month": 5
+    },
     {
       "name": "dgb1q…acz",
       "url": null,
@@ -11,16 +21,6 @@
       "emoji": "💠",
       "amount": "19,590 DGB (≈ $61)",
       "month": null
-    },
-    {
-      "name": "Patrick",
-      "url": "https://github.com/ZuneTracks",
-      "source": "GitHub Sponsors",
-      "time": 1793457626,
-      "tier": "Supporter",
-      "emoji": "💙",
-      "amount": null,
-      "month": 4
     }
   ],
   "recent": [
